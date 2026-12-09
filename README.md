@@ -16,7 +16,7 @@
 
 🤖 AI/ML developer in training. I build models and apps that solve real problems, from GAN image generation to satellite-based fire detection.
 
-🎓 Third-year B.Tech student in Artificial Intelligence & Data Science, Anna University (R2021)
+🎓 Third-year B.Tech student in Artificial Intelligence & Data Science, Anna University
 
 📍 Bengaluru, Karnataka, India
 
@@ -25,8 +25,6 @@
 🏆 Winner Of Hackulus '26 (Hackathon conduced by VIT)
 
 🌍 Open to internships, remote or on-site.
-
-💡 I use AI tools to move fast, and I can explain every line I ship.
 
 </td>
 <td width="40%" valign="top">
